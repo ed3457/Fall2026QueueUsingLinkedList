@@ -2,10 +2,24 @@
 //
 
 #include <iostream>
-
+#include "Queue.h"
+using namespace std; 
 int main()
 {
-    std::cout << "Hello World!\n";
+   
+	Queue tickets;
+
+	tickets.enqueue(2);
+
+	tickets.enqueue(4);
+
+	cout << tickets.start() << endl;
+
+	cout << tickets.end() << endl;
+
+
+
+
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
